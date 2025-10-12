@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #080808;
+  color: #fff;
+  line-height: 1.6;
+  transition: all 0.5s ease-in-out;
+}
+
+/* Light theme styles */
+.light body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #1a1a1a;
+}
+
+.light {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8fafc;
+  --bg-dark: #f1f5f9;
+  --text-primary: #1a1a1a;
+  --text-secondary: #64748b;
+  --text-light: #475569;
+  --accent-primary: #3b82f6;
+  --accent-secondary: #1e40af;
+}
+
+/* Dark theme styles */
+.dark {
+  --bg-primary: #080808;
+  --bg-secondary: #262626;
+  --bg-dark: #1a1a1a;
+  --text-primary: #ffffff;
+  --text-secondary: #ababab;
+  --text-light: #ababab;
+  --accent-primary: #ff004f;
+  --accent-secondary: #e60042;
+}
+
+/* Theme transition animations */
+* {
+  transition: background-color 0.5s ease-in-out, 
+              color 0.5s ease-in-out, 
+              border-color 0.5s ease-in-out,
+              box-shadow 0.5s ease-in-out;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff004f;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e60042;
+}
+
+/* Custom animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(255, 0, 79, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(255, 0, 79, 0.6);
+  }
+}
+
+@keyframes spiderman-wave {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg) scale(1);
+  }
+  25% {
+    transform: translateY(-15px) rotate(5deg) scale(1.05);
+  }
+  50% {
+    transform: translateY(-25px) rotate(10deg) scale(1.1);
+  }
+  75% {
+    transform: translateY(-15px) rotate(5deg) scale(1.05);
+  }
+}
+
+@keyframes web-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes web-pulse {
+  0%, 100% {
+    opacity: 0.1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.3;
+    transform: scale(1.2);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-glow {
+  animation: glow 2s ease-in-out infinite;
+}
+
+.animate-spiderman-wave {
+  animation: spiderman-wave 4s ease-in-out infinite;
+}
+
+.animate-web-spin {
+  animation: web-spin 20s linear infinite;
+}
+
+.animate-web-pulse {
+  animation: web-pulse 3s ease-in-out infinite;
+}
